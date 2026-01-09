@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fefbf7;
+  --foreground: #78350f;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  
+  /* Warm, cozy color palette */
+  --color-cream: #fefbf7;
+  --color-beige-100: #f5f1eb;
+  --color-beige-200: #e8e0d6;
+  --color-beige-300: #d4c4b0;
+  --color-amber-50: #fffbeb;
+  --color-amber-100: #fef3c7;
+  --color-amber-200: #fde68a;
+  --color-amber-500: #f59e0b;
+  --color-amber-600: #d97706;
+  --color-amber-700: #b45309;
+  --color-amber-800: #92400e;
+  --color-amber-900: #78350f;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* Custom utility classes */
+.bg-cream {
+  background-color: var(--color-cream);
+}
+
+.bg-beige-100 {
+  background-color: var(--color-beige-100);
+}
+
+.border-beige-200 {
+  border-color: var(--color-beige-200);
+}
+
+.border-beige-300 {
+  border-color: var(--color-beige-300);
+}
+
+.text-amber-800\/70 {
+  color: rgba(120, 53, 15, 0.7);
+}
+
+.text-amber-800\/60 {
+  color: rgba(120, 53, 15, 0.6);
+}
+
+.text-amber-800\/50 {
+  color: rgba(120, 53, 15, 0.5);
+}
